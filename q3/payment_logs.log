@@ -1,0 +1,25 @@
+2025-03-16 21:51:22,214 - INFO - Received request for /payment.PaymentGateway/Authenticate with metadata: (_Metadatum(key='user-agent', value='grpc-python/1.70.0 grpc-c/45.0.0 (linux; chttp2)'),)
+2025-03-16 21:51:22,508 - INFO - Response for /payment.PaymentGateway/Authenticate: success: true
+message: "Authenticated"
+token: "Shravya-1742142082"
+
+2025-03-16 21:51:41,226 - INFO - Received request for /payment.PaymentGateway/TransferFunds with metadata: (_Metadatum(key='user-agent', value='grpc-python/1.70.0 grpc-c/45.0.0 (linux; chttp2)'), _Metadatum(key='token', value='Shravya-1742142082'))
+2025-03-16 21:51:41,243 - INFO - Received request for /payment.Bank/PreparePayment with metadata: (_Metadatum(key='user-agent', value='grpc-python/1.70.0 grpc-c/45.0.0 (linux; chttp2)'),)
+2025-03-16 21:51:41,245 - INFO - Response for /payment.Bank/PreparePayment: ready: true
+message: "Ready"
+
+2025-03-16 21:51:41,256 - INFO - Received request for /payment.Bank/PreparePayment with metadata: (_Metadatum(key='user-agent', value='grpc-python/1.70.0 grpc-c/45.0.0 (linux; chttp2)'),)
+2025-03-16 21:51:41,257 - INFO - Response for /payment.Bank/PreparePayment: ready: true
+message: "Ready"
+
+2025-03-16 21:51:41,265 - INFO - Received request for /payment.Bank/CommitPayment with metadata: (_Metadatum(key='user-agent', value='grpc-python/1.70.0 grpc-c/45.0.0 (linux; chttp2)'),)
+2025-03-16 21:51:41,266 - INFO - Response for /payment.Bank/CommitPayment: success: true
+message: "Committed"
+
+2025-03-16 21:51:41,275 - INFO - Received request for /payment.Bank/CommitPayment with metadata: (_Metadatum(key='user-agent', value='grpc-python/1.70.0 grpc-c/45.0.0 (linux; chttp2)'),)
+2025-03-16 21:51:41,277 - INFO - Response for /payment.Bank/CommitPayment: success: true
+message: "Committed"
+
+2025-03-16 21:51:41,278 - INFO - Response for /payment.PaymentGateway/TransferFunds: success: true
+message: "2PC Transaction committed successfully"
+

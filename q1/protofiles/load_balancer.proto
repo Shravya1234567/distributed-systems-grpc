@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package loadbalancer;
+
+service LoadBalancing{
+  rpc register_server(server_info) returns (status);
+  rpc report_load(load_info) returns (status);
+  rpc get_server(request) returns (server_info);
+}
+
+service backend_server{
+  rpc manage_client(client_request) returns (status);
+}
+
+message server_info {
+  string server_id = 1;
+  string server_address = 2;
+}
+
+message load_info {
+  string server_id = 1;
+  float cpu_usage = 2;
+}
+
+message request
+{
+  string strategy = 1;
+}
+
+message status {
+  string msg = 1;
+}
+
+message client_request {
+  int32 n = 1;
+}

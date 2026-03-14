@@ -1,0 +1,30 @@
+{
+    "BankA": {
+        "accounts": {
+            "123": {
+                "username": "Shravya",
+                "balance": 1930.0
+            }
+        }
+    },
+    "BankB": {
+        "accounts": {
+            "321": {
+                "username": "Shravya",
+                "balance": 3000.0
+            },
+            "200": {
+                "username": "Alice",
+                "balance": 1900.0
+            }
+        }
+    },
+    "BankC": {
+        "accounts": {
+            "456": {
+                "username": "Shravya",
+                "balance": 1200.0
+            }
+        }
+    }
+}

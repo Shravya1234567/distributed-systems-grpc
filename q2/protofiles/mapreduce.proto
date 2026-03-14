@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+service WorkerService {
+    rpc MapTask(MapRequest) returns (MapResponse);
+    rpc ReduceTask(ReduceRequest) returns (ReduceResponse);
+}
+
+message MapRequest {
+    string input_file = 1;
+}
+
+message MapResponse {
+    string message = 1;
+}
+
+message ReduceRequest {
+    int32 reducer_id = 1;
+}
+
+message ReduceResponse {
+    string message = 1;
+}

@@ -1,0 +1,23 @@
+{
+    "users": {
+        "Shravya": {
+            "password": "$2b$12$V.B8v/MuvE9Or7ZtMnrIhe6.1/QdVcB2lAV0tO9ekzwyJWV.tqBjG", 
+            "banks": [
+                "BankA",
+                "BankB",
+                "BankC"
+            ]
+        },
+        "Alice": {
+            "password": "$2b$12$2icQNo/f5eWMfZUWTyULz.QbDNghSB/MZivqKrfmuo3vnhAM99S2y",
+            "banks": [
+                "BankB"
+            ]
+        }
+    },
+    "banks": {
+        "BankA": "localhost:50052",
+        "BankB": "localhost:50053",
+        "BankC": "localhost:50054"
+    }
+}
